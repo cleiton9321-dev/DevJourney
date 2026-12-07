@@ -1,183 +1,408 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DevJourney - Cleiton Junior</title>
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    <meta name="description" content="Portfólio de desenvolvimento web. Conheça meus projetos e soluções digitais.">
+
+    <meta name="theme-color" content="#F4F1EA">
+
+    <title>DevJourney — Desenvolvedor Web</title>
+
+    <!-- Tipografia -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- JavaScript -->
+    <script src="assets/js/script.js" defer></script>
 </head>
+
 <body>
 
-    <header>
-        <div class="container">
-            <div class="logo">
-                <span>Dev</span>Journey
-            </div>
-            <nav>
-                <ul>
-                    <li><a href="#inicio">Início</a></li>
-                    <li><a href="#timeline">Timeline</a></li>
-                    <li><a href="#projetos">Projetos</a></li>
-                    <li><a href="#evolucao">Evolução</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+<header class="header">
+    <nav class="navbar container">
+
+        <a href="#inicio" class="logo">
+            DevJourney<span>.</span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+        </ul>
+
+        <a href="#contato" class="nav-contact">
+            Vamos conversar ↗
+        </a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false"
+            aria-controls="navLinks">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </nav>
+</header>
+
 
     <main>
-        <section id="inicio">
-            <div class="container">
-                <h2>Minha trajetória durante o semestre</h2>
-                <p>
-                    Neste site apresento minha evolução durante o curso
-                    Técnico em Desenvolvimento de Sistemas, mostrando os
-                    conteúdos estudados, os projetos desenvolvidos e os
-                    conhecimentos que adquiri ao longo do semestre.
+
+        <section class="hero container" id="inicio">
+
+            <div class="hero-content">
+
+                <span class="hero-label">
+                    DESENVOLVIMENTO WEB & CRIATIVIDADE
+                </span>
+
+                <h1>
+                    Transformando ideias em
+                    <span>experiências digitais.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Sou desenvolvedor web em formação, apaixonado
+                    por tecnologia e criação de soluções digitais.
+                    Desenvolvo sites modernos, funcionais e pensados
+                    para cada projeto.
                 </p>
-                <div class="scroll-indicator">
-                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+
+                <div class="hero-actions">
+                    <a href="#projetos" class="button-primary">
+                        Conheça meus projetos ↗
+                    </a>
+
+                    <a href="#contato" class="button-secondary">
+                        Vamos conversar
+                    </a>
                 </div>
+
             </div>
+
+            <div class="hero-decoration">
+                <span>DESIGN</span>
+                <span>CODE</span>
+                <span>CREATE</span>
+            </div>
+
         </section>
 
-        <section id="timeline">
-            <div class="container">
-                <h2>Linha do Tempo</h2>
+<section class="projects container" id="projetos">
 
-                <div class="mes">
-                    <h3>Fevereiro</h3>
-                    <article>
-                        <h4>Hardware</h4>
-                        <p>Conheci os componentes internos do computador.</p>
-                    </article>
-                    <article>
-                        <h4>Sistemas Operacionais</h4>
-                        <p>Aprendi as funções do Windows e Linux.</p>
-                    </article>
-                </div>
+    <div class="section-heading">
 
-                <div class="mes">
-                    <h3>Março</h3>
-                    <article>
-                        <h4>Metodologias Ágeis</h4>
-                        <p>Primeiro contato com Scrum e organização de projetos.</p>
-                    </article>
-                </div>
+        <div>
+            <span class="section-label">MEU TRABALHO</span>
 
-                <div class="mes">
-                    <h3>Abril</h3>
-                    <article>
-                        <h4>HTML</h4>
-                        <p>Criei minhas primeiras páginas web.</p>
-                    </article>
-                    <article>
-                        <h4>Formulários</h4>
-                        <p>Desenvolvi telas de cadastro utilizando HTML.</p>
-                    </article>
-                </div>
+            <h2>
+                Projetos que tiram
+                <span>ideias do papel.</span>
+            </h2>
+        </div>
 
-                <div class="mes">
-                    <h3>Maio</h3>
-                    <article>
-                        <h4>CSS</h4>
-                        <p>Aprendi estilização e organização visual.</p>
-                    </article>
-                    <article>
-                        <h4>Responsividade</h4>
-                        <p>Adaptei páginas para dispositivos móveis.</p>
-                    </article>
-                </div>
+        <p>
+            Uma seleção de projetos que representam
+            minha evolução e experiência no desenvolvimento web.
+        </p>
 
-                <div class="mes">
-                    <h3>Junho</h3>
-                    <article>
-                        <h4>Git e GitHub</h4>
-                        <p>Aprendi versionamento e publicação de projetos.</p>
-                    </article>
-                    <article>
-                        <h4>Projeto Final</h4>
-                        <p>Aplicação prática dos conhecimentos adquiridos.</p>
-                    </article>
-                </div>
+    </div>
+
+    <div class="projects-grid">
+
+        <!-- EDUCORE -->
+        <article class="project-card">
+
+            <div class="project-image project-educore">
+                <span>EDUCORE</span>
+                <small>EDUCATION PLATFORM</small>
             </div>
-        </section>
 
-        <section id="projetos">
-            <div class="container">
-                <h2>Projetos Desenvolvidos</h2>
-                <div class="cards">
-                    <article class="card">
-                        <div class="img-container">
-                            <img src="images/santos.jpg" alt="Print do projeto Ídolos do Santos">
-                        </div>
-                        <h3>Ídolos do Santos</h3>
-                        <p>Página apresentando os principais ídolos do clube.</p>
-                    </article>
-
-                    <article class="card">
-                        <div class="img-container">
-                            <img src="images/blog.jpg" alt="Print do projeto Blog do Santos">
-                        </div>
-                        <h3>Blog do Santos</h3>
-                        <p>Projeto focado em notícias e conteúdo esportivo.</p>
-                    </article>
-
-                    <article class="card">
-                        <div class="img-container">
-                            <img src="images/formulario.jpg" alt="Print do projeto Formulário de Cadastro">
-                        </div>
-                        <h3>Formulário de Cadastro</h3>
-                        <p>Utilização de inputs, labels e validações.</p>
-                    </article>
+            <div class="project-info">
+                <div class="project-meta">
+                    <span>01 / SISTEMA WEB</span>
+                    <span>2026</span>
                 </div>
-            </div>
-        </section>
 
-        <section id="evolucao">
-            <div class="container">
-                <h2>Minha Evolução</h2>
-                <div class="texto-evolucao">
-                    <div class="bloco-evolucao">
-                        <h3>Antes do curso</h3>
-                        <p>Escreva aqui sobre suas primeiras experiências ou a falta de contato prévio com a tecnologia antes de ingressar no ambiente técnico.</p>
-                    </div>
+                <h3>EduCore</h3>
 
-                    <div class="bloco-evolucao">
-                        <h3>Durante o semestre</h3>
-                        <p>Compartilhe os desafios superados, a adaptação à lógica de programação e a rotina de estudos práticos em laboratório.</p>
-                    </div>
+                <p>
+                    Plataforma educacional demonstrativa
+                    para gerenciamento de alunos, atividades
+                    e desempenho escolar.
+                </p>
 
-                    <div class="bloco-evolucao">
-                        <h3>Atualmente</h3>
-                        <p>Explique sua autonomia atual na estruturação de layouts semânticos, estilizações avançadas e versionamento de código.</p>
-                    </div>
-
-                    <div class="bloco-evolucao">
-                        <h3>Próximos objetivos</h3>
-                        <p>JavaScript, Banco de Dados e desenvolvimento focado em lógicas complexas de Back-end.</p>
-                    </div>
+                <div class="project-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
                 </div>
-            </div>
-        </section>
-    </main>
 
-    <footer>
-        <div class="container footer-clean">
-            <p>Cleiton Junior &copy; 2026</p>
-            <div class="social-links">
-                <a href="https://github.com" target="_blank" aria-label="GitHub">
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.1.38-1.99 1.03-2.69-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                <a href="https://cleiton9321-dev.github.io/EduCore/" target="_blank" rel="noopener noreferrer"
+                    class="project-link">
+                    Visualizar projeto ↗
                 </a>
-                <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </div>
+
+        </article>
+
+        <!-- ARRIVA -->
+        <article class="project-card">
+
+            <div class="project-image project-arriva">
+                <span>ARRIVA</span>
+                <small>DIGITAL MENU EXPERIENCE</small>
+            </div>
+
+            <div class="project-info">
+                <div class="project-meta">
+                    <span>02 / APLICAÇÃO WEB</span>
+                    <span>EM ANDAMENTO</span>
+                </div>
+
+                <h3>Arriva</h3>
+
+                <p>
+                    Experiência de cardápio digital com
+                    interface interativa e integração
+                    com uma API.
+                </p>
+
+                <div class="project-tags">
+                    <span>React</span>
+                    <span>JavaScript</span>
+                    <span>API</span>
+                </div>
+
+                <span class="project-link project-disabled">
+                    Projeto em desenvolvimento
+                </span>
+            </div>
+
+        </article>
+
+        <!-- ARCADE ZONE -->
+        <article class="project-card">
+
+            <div class="project-image project-arcade">
+                <span>ARCADE ZONE</span>
+                <small>RETRO GAMING EXPERIENCE</small>
+            </div>
+
+            <div class="project-info">
+                <div class="project-meta">
+                    <span>03 / WEBSITE</span>
+                    <span>2026</span>
+                </div>
+
+                <h3>Arcade-Zone</h3>
+
+                <p>
+                    Website temático inspirado no universo
+                    dos jogos retrô, com catálogo e identidade
+                    visual própria.
+                </p>
+
+                <div class="project-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <a href="https://cleiton9321-dev.github.io/Arcade-Zone/" target="_blank" rel="noopener noreferrer"
+                    class="project-link">
+                    Visualizar projeto ↗
                 </a>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+<section id="sobre" class="about">
+    <div class="about-container container">
+
+        <div class="about-heading">
+            <span class="section-label">02 / SOBRE MIM</span>
+            <h2>Tecnologia, criatividade e vontade de construir.</h2>
+        </div>
+
+        <div class="about-content">
+            <div class="about-text">
+                <p class="about-highlight">
+                    Acredito que a tecnologia ganha valor quando transforma
+                    ideias em experiências úteis e acessíveis.
+                </p>
+
+                <p>
+                    Sou desenvolvedor web em formação e estudante de
+                    Desenvolvimento de Sistemas. Tenho dedicado meu tempo
+                    a aprender e construir projetos que unem funcionalidade,
+                    organização e identidade visual.
+                </p>
+
+                <p>
+                    Minha jornada envolve desenvolvimento web, exploração
+                    de novas tecnologias e aprendizado constante. Gosto de
+                    entender como as coisas funcionam e transformar esse
+                    conhecimento em soluções reais.
+                </p>
+            </div>
+
+            <div class="about-details">
+                <div class="about-detail">
+                    <span>01</span>
+                    <div>
+                        <h3>Aprendizado contínuo</h3>
+                        <p>Evoluindo através de estudos e projetos práticos.</p>
+                    </div>
+                </div>
+
+                <div class="about-detail">
+                    <span>02</span>
+                    <div>
+                        <h3>Olhar para o design</h3>
+                        <p>Valorizo interfaces organizadas, intuitivas e responsivas.</p>
+                    </div>
+                </div>
+
+                <div class="about-detail">
+                    <span>03</span>
+                    <div>
+                        <h3>Foco em soluções</h3>
+                        <p>Busco criar experiências digitais que façam sentido.</p>
+                    </div>
+                </div>
             </div>
         </div>
-    </footer>
+
+    </div>
+</section>
+
+<section id="servicos" class="services">
+    <div class="services-container container">
+
+        <div class="section-heading">
+            <span class="section-label">03 / SERVIÇOS</span>
+            <h2>Soluções digitais para tirar seu projeto do papel.</h2>
+            <p>
+                Desenvolvimento de experiências digitais pensadas para
+                apresentar seu negócio, fortalecer sua presença online
+                e aproximar você dos seus clientes.
+            </p>
+        </div>
+
+        <div class="services-grid">
+
+            <article class="service-card">
+                <span class="service-number">01</span>
+                <div class="service-icon">↗</div>
+                <h3>Landing Pages</h3>
+                <p>
+                    Páginas estratégicas para apresentar produtos,
+                    serviços e transformar visitantes em contatos.
+                </p>
+                <span class="service-category">APRESENTAÇÃO & CONVERSÃO</span>
+            </article>
+
+            <article class="service-card">
+                <span class="service-number">02</span>
+                <div class="service-icon">⌘</div>
+                <h3>Sites Institucionais</h3>
+                <p>
+                    Sites profissionais para empresas que desejam
+                    fortalecer sua presença e credibilidade na internet.
+                </p>
+                <span class="service-category">PRESENÇA DIGITAL</span>
+            </article>
+
+            <article class="service-card">
+                <span class="service-number">03</span>
+                <div class="service-icon">▤</div>
+                <h3>Cardápios & Catálogos</h3>
+                <p>
+                    Catálogos digitais para organizar produtos,
+                    apresentar opções e facilitar pedidos pelo WhatsApp.
+                </p>
+                <span class="service-category">ORGANIZAÇÃO & PRATICIDADE</span>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<section id="contato" class="contact">
+    <div class="contact-container container">
+
+        <span class="section-label">05 / VAMOS CONVERSAR?</span>
+
+        <div class="contact-content">
+            <div class="contact-text">
+                <h2>Tem uma ideia? Vamos tirar ela do papel.</h2>
+                <p>
+                    Está procurando alguém para desenvolver seu site ou
+                    apresentar melhor seu negócio na internet?
+                    Vamos conversar sobre seu projeto.
+                </p>
+            </div>
+
+            <a href="https://wa.me/SEUNUMERO" target="_blank" rel="noopener noreferrer" class="contact-button">
+                Vamos conversar
+                <span>↗</span>
+            </a>
+        </div>
+
+        <div class="contact-links">
+            <a href="mailto:SEUEMAIL">E-mail ↗</a>
+            <a href="https://github.com/cleiton9321-dev" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+
+    </div>
+</section>
+
+
+    </main>
+<footer class="footer">
+    <div class="footer-container container">
+
+        <div class="footer-main">
+            <a href="#inicio" class="footer-logo">DevJourney<span>.</span></a>
+
+            <p>
+                Construindo experiências digitais com criatividade,
+                tecnologia e propósito.
+            </p>
+
+            <nav class="footer-nav">
+                <a href="#inicio">Início</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 DevJourney. Todos os direitos reservados.</span>
+            <span>Desenvolvido com dedicação.</span>
+        </div>
+
+    </div>
+</footer>
 
 </body>
+
 </html>
